@@ -1,0 +1,26 @@
+[
+  {
+    "id": "operit-204",
+    "name": "operit-204",
+    "baseUrl": "http://192.168.28.204:8094",
+    "token_env": "AFB_MCP_OPERIT_204_TOKEN",
+    "enabled": true,
+    "groups": ["all", "root", "telegram"]
+  },
+  {
+    "id": "operit-205",
+    "name": "operit-205",
+    "baseUrl": "http://192.168.28.205:8094",
+    "token_env": "AFB_MCP_OPERIT_205_TOKEN",
+    "enabled": true,
+    "groups": ["all", "browser"]
+  },
+  {
+    "id": "operit-217",
+    "name": "operit-217",
+    "baseUrl": "http://192.168.28.217:8094",
+    "token_env": "AFB_MCP_OPERIT_217_TOKEN",
+    "enabled": true,
+    "groups": ["all", "telegram", "browser"]
+  }
+]

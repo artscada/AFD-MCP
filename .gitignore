@@ -1,0 +1,9 @@
+.env
+dist
+node_modules
+artifacts
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.preferences_pb
+data/*-index.js
